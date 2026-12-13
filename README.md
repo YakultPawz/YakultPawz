@@ -1,3 +1,5 @@
+<img width="299" height="179" alt="image" src="https://github.com/user-attachments/assets/1db7a2e1-b6fd-45f9-b6dc-02195be822d8" />
+
 <img width="900" height="60" alt="image" src="https://github.com/user-attachments/assets/46c336d9-3f1d-48f8-8297-183c3f76c45a" />
 <img width="902" height="202" alt="Screenshot_20261201_135624_Chrome" src="https://github.com/user-attachments/assets/72a36935-4c8b-4ff0-9262-5efbfb116b3b" />
 <img width="400" height="225" alt="snack2" src="https://github.com/user-attachments/assets/e5f524ee-e535-46a1-8c90-8bec13973782" />
@@ -10,4 +12,4 @@
 
 
 
-<img width="1100" height="90" alt="image" src="https://github.com/user-attachments/assets/7ac1ff5d-b884-4e7f-b071-058f17a2a4cd" />
+<img width="4300" height="300" alt="image" src="https://github.com/user-attachments/assets/7ac1ff5d-b884-4e7f-b071-058f17a2a4cd" />
